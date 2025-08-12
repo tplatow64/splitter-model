@@ -1,0 +1,1 @@
+Please refer to the included pdf and powerpoint for more information on this model.
